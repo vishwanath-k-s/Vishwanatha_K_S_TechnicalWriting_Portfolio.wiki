@@ -45,8 +45,8 @@ Line4
 2. [vishwanatha.k-s@capgemini.com](mailto:vishwanatha.k-s@capgemini.com)
 
 <div align="left">
-	<a href="https://www.youtube.com/watch?v=8o76s9alLeo">
-		<img src="https://img.youtube.com/vi/8o76s9alLeo/o.jpg" style="with:100%">
+	<a href="https://capgemini.udemy.com/organization/home/">
+		<img src="https://img.youtube.com/vi/8o76s9alLeo/0.jpg" style="width:100%;">
 	</a>
 </div>
 
