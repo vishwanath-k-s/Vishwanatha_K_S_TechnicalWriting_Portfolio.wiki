@@ -54,3 +54,4 @@ Line4
 
 
 [![V](https://img.youtube.com/vi/8o76s9alLeo/0.jpg)](https://www.youtube.com/watch?v=8o76s9alLeo)
+[![Triumph](https://media.triumphmotorcycles.co.uk/image/upload/f_auto/q_auto:eco/sitecoremedialibrary/media-library/misc/misc-images/logo.svg?la=en-IN&hash=E17E2246CD7E080DCAEAF7230C22FFDD0E46356B)](https://www.triumphmotorcycles.in/dealers/dealer-search?selectedBikeTypes=)
