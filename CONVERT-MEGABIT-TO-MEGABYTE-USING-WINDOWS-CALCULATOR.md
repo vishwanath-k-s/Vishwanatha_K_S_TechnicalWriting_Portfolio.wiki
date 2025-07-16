@@ -16,6 +16,8 @@ To follow this guide, you will need:
 
 ## CHANGE MEGABITS TO MEGABYTES
 1. Open Windows Calculator app: Click **Start**>**Calculator**.
+
+![Image](https://github.com/vishwanath-k-s/Vishwanatha_K_S_TechnicalWriting_Portfolio/blob/main/Picture1.png)
 2. Switch to _Data_ mode: select menu icon (☰) > **Data**.
 3. From the first drop-down, select **Megabits**.
 4. From the second drop-down, select **Megabytes**.
