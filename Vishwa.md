@@ -1,0 +1,2 @@
+Sketch is a vector graphics editor mainly used for UX design of mobile apps and websites. It is an intuitive software that allows first-time users to quickly get familiarized with the tools of graphic design. Sketch can also be integrated with third-party extensions which users can download depending on their needs.
+- quickly get familiarized with 
