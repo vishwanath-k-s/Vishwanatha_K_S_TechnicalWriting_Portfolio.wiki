@@ -72,5 +72,63 @@ Also use -
 
 _itallic_  or __Bold__  *Itallic* or **Bold**
 
-> We can add note by using greate than sign at the begining
+> We can add note by using greater than sign at the beginning
 
+`Code` 
+``` 
+Code block
+Second line
+```
+
+#### List items
+* Using asterisk
++ Plus mark
+- en dash
+
+1. Ordered list
+24. Second item in list
+9. Third
+1. First one again (It will still show it as fourth item)
+
+* item
+  * Sub-Items
+  - en-dash
+
+# Horizontal Rule  
+Using asterisks
+******
+Using undrscore
+___
+
+
+One of the most popular search engine is [Google](https://google.com "Google search")
+> Google search in double quotes inside the parentheses, This is what will be shown when we hover over the link
+
+Although Microsoft's Edge is gaining popularity [Edge][msb]
+
+[msb]: http://bing.com "Edge search engine"
+
+<ksvishwa15@gmail.com>  
+<http://capgemini.com>
+
+Adding inline image:   ![Demo](https://placehold.co/350x400)
+
+Refer to image ![Image][Ref image]
+
+[Ref image]: https://placehold.co/150x150
+[Youtube]: https://youtube.com "youtube"
+[Google]: https://google.com "google"
+
+Refer to youtube [YouTube][Youtube]  or to [Google][Google]
+
+### Table
+
+| Col head 1 | Col header 2 | Cold header 3 |
+|:----------:| ------------:|:------------- |
+| R1, Col1   | R1, Col2     | R1, Col3      |
+
+```python
+x = 8; y = 5;
+Z = x+y;
+print (z)
+```
