@@ -55,3 +55,22 @@ Line4
 
 [![V](https://img.youtube.com/vi/8o76s9alLeo/0.jpg)](https://www.youtube.com/watch?v=8o76s9alLeo)
 [![Triumph](https://media.triumphmotorcycles.co.uk/image/upload/f_auto/q_auto:eco/sitecoremedialibrary/media-library/misc/misc-images/logo.svg?la=en-IN&hash=E17E2246CD7E080DCAEAF7230C22FFDD0E46356B)](https://www.triumphmotorcycles.in/dealers/dealer-search?selectedBikeTypes=)
+
+To go to next para push **enter** key twice
+
+To go to next line give double space at the end of the line  
+Like above
+
+For header we can also use = below header
+========================================
+
+Also use -
+----------
+
+\_Underscore\_ Vishwa
+
+
+_itallic_  or __Bold__  *Itallic* or **Bold**
+
+> We can add note by using greate than sign at the begining
+
